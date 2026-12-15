@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this release when using idop-fast."
 title: "idop-fast: Efficient gene network reconstruction from single-cell RNA counts"
 type: software
-version: "0.1.0"
+version: "0.1.1"
 license: MIT
 authors:
   - family-names: "Tang"
@@ -10,9 +10,11 @@ authors:
     affiliation: "State Key Laboratory of Oral & Maxillofacial Reconstruction and Regeneration, National Clinical Research Center for Oral Diseases, Shaanxi Clinical Research Center for Oral Diseases, Department of Oral and Maxillofacial Surgery, School of Stomatology, The Fourth Military Medical University, Xi’an, Shaanxi, China"
 repository-code: "https://github.com/omics-odysseus/idop-fast"
 abstract: >-
-  A CPU extension for static idopNetwork fits. It computes cell-wise expression indices
-  from sparse counts, reuses constrained optimization templates and integrated bases,
-  and evaluates gene-to-gene contributions for active coefficient blocks.
+  idop-fast reconstructs directed gene networks from single-cell RNA data on
+  a CPU. It computes one expression index per cell from sparse inputs, reuses
+  constrained solver templates and integrated bases, and evaluates fitted
+  contributions for active source-target blocks. The output links mean edge
+  weights to contribution curves along the expression gradient.
 keywords:
   - single-cell RNA sequencing
   - gene regulatory networks
